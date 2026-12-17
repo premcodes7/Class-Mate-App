@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ClassMate</string>
+    <color name="launch_background">#F2F7FF</color>
+    <style name="Theme.ClassMate" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/launch_background</item>
+        <item name="android:colorAccent">#2459C3</item>
+    </style>
+</resources>
